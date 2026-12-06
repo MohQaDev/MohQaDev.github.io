@@ -77,3 +77,5 @@ Project screenshot/video filenames (`donorHomePage.png`, `demo.mp4`, etc.) are *
 
 - `later.md` (in repo root) is the author's own editing cheat sheet — useful cross-reference if something here is unclear. `guide.md` / `full_guide.md` are unrelated long-form writeups about the ISS Dashboard project, not site docs.
 - `.hugo_build.lock`, `public/`, and `resources/` are build artifacts; don't commit changes to them deliberately.
+- **CV PDF:** `static/MohammadAlQadi_CV.pdf` is printed from `assets/CV/Mohammad_AlQadi_CV.md`. The `<style>` block at the top of that file sets the A4 print layout (margins, fonts, compact headings with right-aligned dates), so any Markdown-to-PDF tool that keeps raw HTML reproduces it — e.g. VS Code "Markdown PDF", or markdown-it + headless Chromium (`chromium --headless --no-pdf-header-footer --print-to-pdf=out.pdf cv.html`). Keep `content/cv.md` (web page) in sync with it, and target 2 pages.
+- **Public repo:** don't put employer-internal identifiers (internal hostnames, service-account names, secret/variable names, internal repo slugs) in the CV or any page.

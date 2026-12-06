@@ -11,120 +11,88 @@ ShowBreadCrumbs: false
 
 ## Mohammad Ayman Ghazi Al Qadi
 
-Amman, Jordan  •  +962-79-767-8128  •  [mohqa.dev@outlook.com](mailto:mohqa.dev@outlook.com)  •  [LinkedIn](https://www.linkedin.com/in/mohammad-al-qadi-a96643261)  •  Age: 22
+Amman, Jordan  •  +962-79-767-8128  •  [mohqa.dev@outlook.com](mailto:mohqa.dev@outlook.com)  •  [LinkedIn](https://www.linkedin.com/in/mohammad-al-qadi-a96643261)  •  [GitHub](https://github.com/MohQaDev)  •  Age: 22
 
-**About me** — Final-year Computer Science student at PSUT with hands-on experience building full-stack applications across mobile, backend, database, and enterprise cloud/AI layers. Comfortable taking a project from schema design to deployment, and quick to pick up new stacks. Looking to join a team where I can contribute from day one and keep growing as a developer.
+Final-year Computer Science student (PSUT, ABET-accredited) and Digital Transformation Intern at UNRWA Headquarters. I build full-stack, cloud, and AI engineering systems end to end — from schema design to deployment — across Flutter, Node.js, PostgreSQL, Azure, Power Platform, GitHub Actions, and containerized RAG/agentic pipelines. A fast learner who picks up new stacks quickly and contributes from day one.
 
 ---
 
 ## Education
 
-**Princess Sumaya University of Technology** — Amman, Jordan
-B.Sc. in Computer Science *(ABET Accredited)* — *Sep 2022 – Expected Sep 2026*
+**Princess Sumaya University of Technology (PSUT)** — Amman, Jordan  
+B.Sc. Computer Science *(ABET-accredited)*  •  *Sep 2022 – expected Sep 2026*  
+Coursework: Data Analysis, Software Engineering, Operating Systems, Data Structures, Algorithms, AI, Software Development.
 
-- Relevant coursework: Data Analysis, Software Engineering, Operating Systems, Data Structures, Algorithms, AI, Software Development
-
-**Al-Rowad International Schools** — Riyadh, Saudi Arabia
-IGCSE & A-Level *(Tawjihi Equivalency)* — *Graduated 2022*
-
-- A-Level subjects: Physics, Mathematics, Computer Science — Grade **A**
-- Equated average: **94.4%** *(Jordanian Ministry of Education Equivalency)*
+**Al-Rowad International Schools** — Riyadh, Saudi Arabia  
+IGCSE & A-Level *(Tawjihi equivalency)*  •  *Graduated 2022*  
+A-Levels in Physics, Mathematics, and Computer Science — Grade **A**; equated average **94.4%** *(Jordanian Ministry of Education)*.
 
 ---
 
-## Languages
+## Experience
 
-- **Arabic** — Native
-- **English** — Fluent (Academic & Professional)
-
----
-
-## Relevant Experience
-
-### UNRWA HQA (Headquarters) — Amman, Jordan
+### UNRWA Headquarters — Amman, Jordan
 
 **Digital Transformation Intern**  •  *Aug 2026 – Present*
 
-- **AutoDoc (Enterprise AI Documentation Tool):** Conceived and engineered an automated documentation generator following an enterprise AI research initiative. The system pulls repositories from Azure and deploys cloud-based agents to generate architecture-compliant documentation accompanied by diagrams conforming strictly to Microsoft Azure standards (icons, styling, and layouts), supporting multi-project queueing and parallel agent execution.
-  - **Cost & Vector Optimization:** Integrated `fastembedder` and Qdrant vector database storage to drastically reduce AI operational token costs while maintaining high semantic accuracy.
-  - **Spec-Driven Rendering:** Leveraged `korki`, `korki-mermaid`, and `weasyprint` driven by custom `.mjs` scripting to render clean HTML, PDF, Markdown, and fully editable Draw.io architecture diagrams directly from specs at minimal cost.
-  - **Enterprise Publishing Pipeline:** Automated the end-to-end publishing workflow to generate Backstage-friendly TechDocs, enabling seamless integration and developer viewing across the enterprise GitHub portal.
-- **KFW_Reports:** Developed and deployed a new version of the KFW Reports application in PowerApps to track business progress goals across UNRWA’s education and health departments, integrating Metaverse DB and SharePoint for attachments.
-- **eUNURWA:** Contributing to the eUNURWA platform, working with React Native, PostgreSQL, Metaverse DB, Logic Apps, Dynamics 365, and Power Automate.
+- **Serverless GitHub Enterprise platform — zero servers, zero databases, zero npm dependencies.** With dedicated server, database, and hosting support out of reach for an intern, designed and built a three-repository platform entirely from native GitHub building blocks: **Pages** (static HTML/JavaScript front ends), **Issues** (asynchronous request mailbox), **Actions** on self-hosted Linux runners (Node.js 20 built-ins only) as compute, **branch-locked environments and secrets** for credential isolation, and **Git** for configuration and audit history.
+  - **Shared sign-in service:** OAuth + PKCE through a GitHub App with no backend and no client secret in the browser. Each tab seals its authorization code to a mailbox public key with **ECIES** (ECDH P-256, HKDF-SHA256, AES-256-GCM); a branch-locked workflow decrypts it, rejects requests older than 10 minutes, exchanges the code for an 8-hour user token (real-user check, refresh tokens discarded), and seals the reply to the tab's ephemeral key. Every dashboard runs on the user's own token, making the issue author a tamper-proof identity.
+  - **Multi-approver ("AND") deployment approval gate:** One organization-wide dashboard for every pending approval, fixing GitHub's single-reviewer "OR" environments without chaining environments. A service-account required reviewer blocks bypass; pipelines open requests via a reusable composite action; a central JSON approvers config defines per-pipeline reviewers and teams with optional strict ordering. Enforces one-person-one-slot and turn order, then approves, rejects, or expires the waiting deployment via the API, keeping labeled bot-comment state as a full audit trail. Admin flow re-verifies the admin role, validates config on push, auto-grants/revokes approver access, and checks `performed_via_github_app` so pipelines can never forge votes or settings.
+  - **Per-user Copilot usage & budget dashboard:** Self-service view of each developer's current-month Copilot credits (total and per model) against their personal USD budget, without exposing billing credentials or anyone else's data: read-only enterprise-billing GitHub App in a locked environment, identity bound to the issue author (10-second per-user cooldown), replies end-to-end encrypted (AES-256-GCM wrapped with a non-exportable per-tab **RSA-OAEP-2048** key), answered requests auto-deleted, strict Content Security Policy.
+  - **Hardening across all three:** scripts pinned to `main` by commit SHA, only unedited `github-actions[bot]` comments trusted, self-cleaning ephemeral issues beside a durable approval audit trail, and self-diagnosing secret and token health errors.
+- **AutoDoc — containerized AI documentation & diagramming suite:** Conceived and engineered a local-first, single-command (`compose up` on Podman/Docker, persistent volumes) AI platform that turns source codebases into finished technical documentation and Azure-standard diagrams.
+  - **Local indexing, RAG & parallel generation:** Ingests `.zip` archives or pulls repositories directly from **Azure DevOps**, chunks and indexes code locally with **FastEmbed** embeddings and **Qdrant** vector search (minimizing token costs while keeping indexing on-device), and runs parallel multi-document generation (snippet-grounded or full-codebase agentic reads) across a customizable **12-document catalog** (Overview, Architecture, Setup, Config, API Reference, Data Model, Dependencies, Workflows, Security, Runbook, and OpenAPI specs).
+  - **Quality gates, redaction & model routing:** Supports per-document model routing across **GitHub Copilot**, **Anthropic-compatible APIs**, and local **GGUF** models; enforces page targets with iterative top-up passes, automatically rewrites outputs failing structural checks (title, contents, required sections, length), and redacts detected secrets/tokens to `<REDACTED>`.
+  - **Diagram Studio, Document Tools & Backstage publishing:** Generates Microsoft **Azure-icon** architecture, sequence, data-model, environment, and timeline diagrams plus editable **`.drawio`**, PNG, and SVG files (**Kroki**, **Kroki-Mermaid**, **WeasyPrint**, custom `.mjs` scripts); includes zero-AI-cost HTML/PDF rebuilds and AI revision tools, outputs repo-ready `docs/` and dated Markdown/HTML/PDF libraries, and auto-generates **Backstage** `catalog-info.yaml`, `mkdocs.yml`, and **TechDocs** workflows.
+- **KFW Reports (Power Apps):** Rebuilt and **deployed** a new version of the app tracking business progress goals across UNRWA's Education and Health departments — custom screens, views, and features on **Dataverse**, with **SharePoint** attachments.
+- **e-UNRWA platform:** Contributing to ongoing development with React Native, PostgreSQL, Dataverse, Logic Apps, Dynamics 365, and Power Automate.
+
+### NestJS — Backend Trainee
+
+*Dec 2023 (during university)*
+
+- Built backend and frontend features (business logic, APIs) with a NestJS instructor for a privacy-focused, developer-friendly social media app and a **Shopify-integrated** shopping app for an online client.
+- Self-studied and applied **NoSQL** (document and key-value stores): schema design, querying, and backend integration.
+
+---
+
+## Projects
 
 ### JoBlood — Open-Source Blood Bank System
 
-**Flutter Developer & Backend Developer**  •  *University Final Year Project*
+**Flutter & Backend Developer**  •  *University final-year project*  •  [Project page](/projects/joblood/)
 
-- Built a **full-stack**, multi-role blood bank management system that digitizes the full donation lifecycle — from donor scheduling and staff-recorded donations to lab storage monitoring and administrative oversight.
-- **Frontend (Flutter/Dart):** Responsive cross-platform interface (mobile, web, desktop); role-based navigation across four user roles (Donor, Lab Staff, Lab Manager, Admin); a 4-step donation scheduling wizard; live temperature graphs drawn with `CustomPainter`; live Arabic/English language toggle — all using `ValueNotifier` with no external state-management packages.
-- **Backend (Shelf/Dart):** Designed and implemented a stateless REST API using Shelf and shelf_router — 30+ endpoints across auth, users, labs, donations, blood units, temperature logs, and scheduling.
-- **Database:** Designed the full **PostgreSQL** schema (10+ tables) with relational constraints, foreign keys, and business rules such as unique booking enforcement, auto-calculated blood expiry, and blacklist checks.
-- **Deployment:** Containerized with **Docker** for streamlined deployment and environment consistency.
-- Portfolio: [JoBlood](/projects/joblood/)
+- **Full-stack**, multi-role system digitizing the whole donation lifecycle — donor scheduling, staff-recorded donations, lab storage monitoring, and admin oversight — for four roles (Donor, Lab Staff, Lab Manager, Admin).
+- **Flutter/Dart front end** for mobile, web, and desktop: role-based navigation, 4-step scheduling wizard, live temperature graphs (`CustomPainter`), live Arabic/English toggle — all on `ValueNotifier` with no external state-management packages; Firebase Auth (phone OTP) and push notifications.
+- **Stateless REST API (Shelf/Dart)** with 30+ endpoints (auth, users, labs, donations, blood units, temperature logs, scheduling) over a **PostgreSQL** schema of 10+ tables enforcing unique bookings, auto-calculated blood expiry, and blacklist checks; containerized with **Docker**.
 
 ### ISS Dashboard — Mobile SOC for Linux
 
-**Flutter Developer**  •  *University Information Security Project*
+**Flutter Developer**  •  *University information security project*  •  [Project page](/projects/iss/)
 
-- Built a Flutter application that turns a phone into a live **Security Operations Center (SOC)** for a Linux server — one codebase ships in two modes: **host** (runs on the monitored Linux machine) and **client** (Android, connects over SSH).
-- **Architecture:** Designed a `CmdRunner` abstraction with `LocalRunner` (`Process.run` / `Process.start`) and `SshRunner` (`dartssh2`) implementations — every panel calls the same `runCmd` / `streamCmd` wrappers, so a single codebase serves both modes with **zero conditional UI logic**.
-- **Eight panels across four tabs:** live RX/TX traffic chart from `/proc/net/dev` with a rolling hour/day/month aggregator, streaming `journalctl -f` viewer, Fail2Ban jail control (banned IPs, one-tap unban), UFW / iptables firewall management, a **ransomware detector** running an embedded Python script that computes Shannon entropy on open file descriptors and one-tap `kill -9`s suspect processes, systemd services, Lynis security audits + Nmap scans, and an interactive terminal.
-- **Cross-platform:** Single **Flutter** codebase shipping to **Android and Linux desktop**; panels stay alive in memory via `IndexedStack` so streams and timers never reset on tab switch.
-- Portfolio: [ISS Dashboard](/projects/iss/)
-
-### NestJS
-
-**Backend Trainee**  •  *Dec 2023 (during university)*
-
-- Collaborated with a NestJS instructor on a social-media project — a developer-friendly application with advanced privacy features — and a shopping application integrated with Shopify for an online client.
-- Contributed to both backend and frontend components, working through business logic and API implementation.
-- **NoSQL databases:** Self-studied and applied NoSQL concepts (document-oriented and key-value stores), gaining hands-on experience in schema design, querying, and integration.
+- Turns a phone into a live **Security Operations Center** for a Linux server. One Flutter codebase (Android + Linux desktop) ships as **host** (on the server) or **client** (over SSH) via a `CmdRunner` abstraction (`LocalRunner` / `SshRunner` on `dartssh2`) — **zero conditional UI logic**.
+- Eight panels: live RX/TX traffic from `/proc/net/dev` with hour/day/month rollups, streaming `journalctl -f`, Fail2Ban jail control, UFW/iptables firewall, systemd services, Lynis audits + Nmap scans, an interactive terminal, and a **ransomware detector** that scores open files by Shannon entropy and kills suspect processes in one tap; `IndexedStack` keeps streams alive across tabs.
 
 ---
 
-## Achievements
+## Skills
 
-- **ACM Coding Marathon** — Amman, Jordan, May 2024 *(University Competition)* — ranked **19 / 28**.
-
----
-
-## Projects *(completed during university studies)*
-
-**OOP — Pharmacy Simulator**  
-Pharmacy management simulation in C++ focused on object-oriented design for inventory management, sales processing, and customer data storage.  
-GitHub: [CPP-Pharmacy-Simulator](https://github.com/MohQaDev/CPP-Pharmacy-Simulator)
-
-**Hardware Store — E-Commerce Website**  
-Hardware e-commerce site using HTML, CSS, JavaScript, PHP, and SQL — product listings, basic backend logic, and database interaction.  
-GitHub: [Hardware-Store](https://github.com/MohQaDev/Hardware-Store)
-
-**E-Commerce App — UI/UX Design (Figma)**  
-E-commerce application interface designed in Figma, applying HCI principles for a clear and user-friendly UI.  
-GitHub: [E-Commerce-Design-Figma](https://github.com/MohQaDev/E-Commerce-Design-Figma)
-
-**Social Media Backend — NestJS (Sample)**  
-Sample backend for a social media application using NestJS, written under guidance — focused on backend structure and best practices.  
-GitHub: [Social-Media-Be-Backend-Sample](https://github.com/MohQaDev/Social-Media-Be-Backend-Sample)
+- **AI & LLM engineering:** Agentic & parallel multi-document pipelines, Retrieval-Augmented Generation (RAG), code chunking, local embeddings (**FastEmbed**) & vector search (**Qdrant**), multi-provider model routing (GitHub Copilot, Anthropic-compatible APIs, local **GGUF** models), iterative quality-gate & auto-rewrite loops, automated secret redaction, spec-to-diagram synthesis (**Kroki**, **Mermaid**, **Draw.io**), and **Backstage TechDocs** automation.
+- **Languages:** Dart, JavaScript / Node.js, SQL, C++, Power Fx, HTML/CSS; working knowledge of Java and C# / .NET (coursework and self-study). Primary depth: Dart/Flutter and Node.js.
+- **Frameworks & data:** Flutter, Shelf, NestJS, React Native, PostgreSQL, NoSQL, Qdrant.
+- **Cloud & platforms:** GitHub Enterprise (Actions, Pages, Apps, OAuth/PKCE), Azure & Azure DevOps, AWS, Power Apps, Power Automate, Logic Apps, Dynamics 365, Dataverse, SharePoint, Backstage, Firebase, Docker / Podman, Git, Figma.
+- **Security & systems:** Linux daily driver (command line, processes, server operations); Web Crypto (ECDH/ECIES, AES-GCM, RSA-OAEP); SSH, Fail2Ban, UFW/iptables.
 
 ---
 
 ## Certifications & Courses
 
-- **Amazon Web Services — Cloud Practitioner Training** *(Jordanian Ministry of Digital Affairs)*  
-  Covered cloud fundamentals and cloud architecture at scale. Currently in the process of sitting for the **official AWS Cloud Practitioner certification exam**.  [📜 Course Completion Certificate (PDF)](/AWS_CloudPractitioner_Certificate.pdf)
-- **AWS — Basic Cloud Computing Course** — basics of cloud computing and how AWS delivers services at scale.
-- **AWS — Basic AI Course** — AI fundamentals: neural networks, evolving algorithms, and core concepts behind building AI systems.
-- **Bookkeeping Basics** — Coursera — foundational accounting basics.
-- **ISACA Session** — AI & Digital Transformation.
+- **AWS Cloud Practitioner Training** — Jordanian Ministry of Digital Affairs: cloud fundamentals and architecture at scale; now sitting the **official AWS Cloud Practitioner exam**  •  [📜 Course Completion Certificate (PDF)](/AWS_CloudPractitioner_Certificate.pdf)
+- **AWS Basic Cloud Computing** (how AWS delivers services at scale)  •  **AWS Basic AI** (neural networks, evolving algorithms)  •  **Bookkeeping Basics** (Coursera)  •  **ISACA session:** AI & Digital Transformation
 
 ---
 
-## Skills & Attributes
+## Achievements & Languages
 
-- **Fast learner & adaptable** — picks up new technologies, frameworks, and environments quickly; demonstrated across mobile, backend, web, low-code/cloud platforms, and AI domains.
-- **Linux** — daily driver for development; comfortable with the command line, file system, process management, and server-side operations.
-- **Languages & Frameworks:** C++, Dart, Flutter, Shelf, NestJS, Node.js, JavaScript, React Native, HTML/CSS, SQL, NoSQL, PostgreSQL, Java, C# / .NET
-  - Comfortable working across multiple paradigms and runtimes — primary depth in Dart/Flutter and Node.js, with working knowledge of Java and C# / .NET applied through academic coursework and self-study.
-- **Tools & Platforms:** Azure, PowerApps, Power Automate, Dynamics 365, SharePoint, Metaverse DB, Backstage, Firebase, AWS, Figma, Git/GitHub, Linux
-- **AI proficiency:** adept at leveraging AI tools and building agentic document generation workflows effectively to accelerate development and optimize operational costs.
+- **ACM Coding Marathon** — Amman, May 2024 *(university competition)*: ranked **19 / 28**.
+- **Arabic** — native  •  **English** — fluent (academic & professional)

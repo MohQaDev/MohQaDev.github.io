@@ -49,9 +49,9 @@ buildExpired = false
     Content = """
 <p style="text-align:center;margin:0 0 1.5rem 0;"><img src="/img/avatar.jpeg" alt="Mohammad Al Qadi" style="width:180px;height:180px;border-radius:50%;object-fit:cover;border:3px solid var(--border);"></p>
 
-Final-year **Computer Science** student at **Princess Sumaya University of Technology** (PSUT), Amman. I build full-stack applications across mobile, backend, and database layers — comfortable taking a project from schema design to deployment.
+Final-year **Computer Science** student at **Princess Sumaya University of Technology** (PSUT), Amman, and **Digital Transformation Intern at UNRWA Headquarters**. I build full-stack applications across mobile, backend, and database layers — comfortable taking a project from schema design to deployment.
 
-I'm most at home with **Flutter / Dart**, **Node / NestJS**, and **PostgreSQL**, daily-drive **Linux**, and pick up new stacks quickly.
+I'm most at home with **Flutter / Dart**, **Node / NestJS**, and **PostgreSQL**, daily-drive **Linux**, and pick up new stacks quickly. At UNRWA I built a serverless GitHub Enterprise platform (sign-in service, multi-approver deployment gate, and Copilot usage dashboard) with zero servers, zero databases, and zero npm dependencies, plus **AutoDoc** — a local-first containerized AI documentation and Azure diagramming suite.
 
 📄 [Download my CV](/MohammadAlQadi_CV.pdf) &nbsp;•&nbsp; ✉️ [mohqa.dev@outlook.com](mailto:mohqa.dev@outlook.com) &nbsp;•&nbsp; 📍 Amman, Jordan
 
