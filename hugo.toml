@@ -51,7 +51,7 @@ buildExpired = false
 
 Final-year **Computer Science** student at **Princess Sumaya University of Technology** (PSUT), Amman, and **Digital Transformation Intern at UNRWA Headquarters**. I build full-stack applications across mobile, backend, and database layers — comfortable taking a project from schema design to deployment.
 
-I'm most at home with **Flutter / Dart**, **Node / NestJS**, and **PostgreSQL**, daily-drive **Linux**, and pick up new stacks quickly. At UNRWA I built a serverless GitHub Enterprise platform (sign-in service, multi-approver deployment gate, and Copilot usage dashboard) with zero servers, zero databases, and zero npm dependencies, plus **AutoDoc** — a local-first containerized AI documentation and Azure diagramming suite.
+I'm most at home with **Flutter / Dart**, **Node / NestJS**, and **PostgreSQL**, daily-drive **Linux**, and pick up new stacks quickly. At UNRWA I built a serverless GitHub Enterprise platform (sign-in service, multi-approver deployment gate, and Copilot usage dashboard) with zero servers, zero databases, and zero npm dependencies, plus **AutoDoc** — a local-first Docker/Podman AI documentation and Azure diagramming suite used to document **100+ large projects**.
 
 📄 [Download my CV](/MohammadAlQadi_CV.pdf) &nbsp;•&nbsp; ✉️ [mohqa.dev@outlook.com](mailto:mohqa.dev@outlook.com) &nbsp;•&nbsp; 📍 Amman, Jordan
 
