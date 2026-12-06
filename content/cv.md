@@ -11,16 +11,16 @@ ShowBreadCrumbs: false
 
 ## Mohammad Ayman Ghazi Al Qadi
 
-Amman, Jordan  •  +962-79-767-8128  •  [mohqa.dev@outlook.com](mailto:mohqa.dev@outlook.com)  •  [LinkedIn](https://www.linkedin.com/in/mohammad-al-qadi-a96643261)  •  [GitHub](https://github.com/MohQaDev)  •  Age: 22
+Amman, Jordan  •  +962-79-767-8128  •  [mohqa.dev@outlook.com](mailto:mohqa.dev@outlook.com)  •  [LinkedIn](https://www.linkedin.com/in/mohammad-al-qadi-a96643261)  •  [GitHub](https://github.com/MohQaDev)
 
-Final-year Computer Science student (PSUT, ABET-accredited) and Digital Transformation Intern at UNRWA Headquarters. I build full-stack, cloud, and AI engineering systems end to end — shipping zero-server enterprise platforms to bypass slow infrastructure cycles, local-first RAG tools, and cross-platform apps across Flutter, Node.js, PostgreSQL, Azure, and GitHub Enterprise.
+Computer Science graduate (PSUT, ABET-accredited) and Digital Transformation Intern at UNRWA Headquarters. I build and rigorously test full-stack, cloud, and AI engineering systems end to end — shipping zero-server enterprise platforms to bypass slow infrastructure cycles, local-first RAG tools, and cross-platform apps across Flutter, Node.js, PostgreSQL, Azure, and GitHub Enterprise.
 
 ---
 
 ## Education
 
 **Princess Sumaya University of Technology (PSUT)** — Amman, Jordan  
-B.Sc. Computer Science *(ABET-accredited)*  •  *Sep 2022 – expected Sep 2026*  
+B.Sc. Computer Science *(ABET-accredited)*  •  *Sep 2022 – Sep 2026*  
 Coursework: Software Engineering, Operating Systems, Data Structures & Algorithms, Data Analysis, AI.
 
 **Al-Rowad International Schools** — Riyadh, Saudi Arabia  
@@ -35,7 +35,7 @@ A-Levels in Physics, Mathematics, and Computer Science (Grade **A**); **94.4%** 
 
 **Digital Transformation Intern**  •  *Aug 2026 – Present*
 
-- **Zero-Server GitHub Enterprise Platform:** **Proposed and architected** to bypass 1–2 month VM provisioning and infrastructure/security approval cycles — turning already-approved GitHub features (**Pages**, **Issues**, **Actions** on self-hosted Linux runners, **branch-locked environments**, and **Git**) into a three-repo internal platform with **zero servers, zero databases, and zero npm dependencies** (Node.js 20 built-ins only), hardened with commit-SHA script pinning and bot-only trust:
+- **Zero-Server GitHub Enterprise Platform:** **Proposed and architected** to bypass 1–2 month VM provisioning and infrastructure/security approval cycles — turning already-approved GitHub features (**Pages**, **Issues**, **Actions** on self-hosted Linux runners, **branch-locked environments**, and **Git**) into a three-repo internal platform with **zero servers, zero databases, and zero npm dependencies** (Node.js 20 built-ins only), hardened with commit-SHA script pinning, bot-only trust, and rigorous end-to-end validation:
   - **Shared Serverless Sign-In:** Enabled static dashboards to authenticate users safely without a backend server or browser-held secrets — sealing OAuth + PKCE exchanges over Issues with ephemeral **ECIES** encryption (ECDH P-256, HKDF-SHA256, AES-256-GCM) to issue 8-hour user tokens and give downstream tools tamper-proof identity.
   - **Multi-Approver ("AND") Deployment Gate:** Solved a real DevOps gap — GitHub environments only require *any single* reviewer ("OR") unless teams chain environments — by building a central dashboard that gathers pending approvals org-wide, enforces ordered/unordered multi-person and team sign-off, syncs approver access, prevents forgery, and preserves a full audit trail.
   - **Per-User Copilot Usage & Budget Dashboard:** Gave developers self-service visibility into their own monthly AI credits and personal USD budget without exposing enterprise billing credentials or coworkers' data — pairing a locked billing GitHub App with end-to-end **RSA-OAEP + AES-GCM** encrypted replies, strict CSP, and self-cleaning issues.
@@ -79,18 +79,12 @@ A-Levels in Physics, Mathematics, and Computer Science (Grade **A**); **94.4%** 
 - **Languages:** Dart, JavaScript / Node.js, SQL, C++, Power Fx, HTML/CSS; working knowledge of Java & C# / .NET *(core depth: Dart/Flutter, Node.js)*.
 - **Frameworks & data:** Flutter, Shelf, NestJS, React Native, PostgreSQL, NoSQL, Qdrant.
 - **Cloud & DevOps:** GitHub Enterprise (Actions, Pages, Apps, OAuth/PKCE), Azure & Azure DevOps, AWS, Power Platform (Power Apps, Power Automate, Logic Apps, Dynamics 365, Dataverse), SharePoint, Backstage, Firebase, Docker / Podman, Git.
-- **Security & systems:** Linux daily driver, Web Crypto (ECDH/ECIES, AES-GCM, RSA-OAEP), SSH, Fail2Ban, UFW/iptables.
+- **Security & systems:** Linux daily driver, applied cryptography (ECDH/ECIES, AES-GCM, RSA-OAEP), SSH, Fail2Ban, UFW/iptables.
 
 ---
 
-## Certifications & Courses
+## Certifications, Courses & Languages
 
 - **AWS Cloud Practitioner Training** — Jordanian Ministry of Digital Affairs *(preparing for official exam)*  •  [📜 Course Completion Certificate (PDF)](/AWS_CloudPractitioner_Certificate.pdf)
-- **Additional Courses:** AWS Basic Cloud Computing  •  AWS Basic AI  •  Bookkeeping Basics (Coursera)  •  ISACA AI & Digital Transformation
-
----
-
-## Achievements & Languages
-
-- **ACM Coding Marathon** — Amman, May 2024 *(university competition)*: ranked **19 / 28**.
+- **Additional Courses:** AWS Basic Cloud Computing  •  AWS Basic AI  •  ISACA AI & Digital Transformation
 - **Languages:** **Arabic** (native)  •  **English** (fluent, academic & professional)

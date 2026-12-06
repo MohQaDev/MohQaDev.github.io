@@ -7,7 +7,7 @@ ShowBreadCrumbs: false
 
 ## Who I am
 
-I'm **Mohammad Ayman Ghazi Al Qadi** — a 22-year-old, final-year Computer Science student at **Princess Sumaya University of Technology** (PSUT) in Amman, Jordan, and a **Digital Transformation Intern at UNRWA Headquarters**. I build full-stack and cloud systems across mobile, backend, database, and automation layers, and I'm comfortable taking a project from schema design all the way to deployment.
+I'm **Mohammad Ayman Ghazi Al Qadi** — a Computer Science graduate from **Princess Sumaya University of Technology** (PSUT) in Amman, Jordan, and a **Digital Transformation Intern at UNRWA Headquarters**. I build and rigorously test full-stack, cloud, and AI systems across mobile, backend, database, and automation layers, and I'm comfortable taking a project from schema design all the way to deployment.
 
 I'm looking to join a team where I can contribute from day one and keep growing as a developer.
 
@@ -28,7 +28,7 @@ I'm looking to join a team where I can contribute from day one and keep growing 
 ## Education
 
 **Princess Sumaya University of Technology** — Amman, Jordan  
-B.Sc. in Computer Science *(ABET Accredited)* — Sep 2022 – Expected Sep 2026  
+B.Sc. in Computer Science *(ABET Accredited)* — Sep 2022 – Sep 2026  
 Relevant coursework: Data Analysis, Software Engineering, Operating Systems, Data Structures, Algorithms, AI, Software Development.
 
 **Al-Rowad International Schools** — Riyadh, Saudi Arabia  
@@ -69,10 +69,9 @@ Collaborated with a NestJS instructor on a social-media app with advanced privac
 
 ## Certifications & Courses
 
-- **AWS Cloud Practitioner Training** — Jordanian Ministry of Digital Affairs (sitting for the official exam) — [📜 course completion certificate (PDF)](/AWS_CloudPractitioner_Certificate.pdf)
+- **AWS Cloud Practitioner Training** — Jordanian Ministry of Digital Affairs (preparing for the official exam) — [📜 course completion certificate (PDF)](/AWS_CloudPractitioner_Certificate.pdf)
 - **AWS — Basic Cloud Computing**
 - **AWS — Basic AI**
-- **Bookkeeping Basics** — Coursera
 - **ISACA Session** — AI & Digital Transformation
 
 ---
@@ -81,9 +80,3 @@ Collaborated with a NestJS instructor on a social-media app with advanced privac
 
 - **Arabic** — Native
 - **English** — Fluent (academic & professional)
-
----
-
-## Achievements
-
-- **ACM Coding Marathon** — Amman, May 2024 — ranked 19 / 28.

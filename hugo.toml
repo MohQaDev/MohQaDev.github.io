@@ -18,7 +18,7 @@ buildExpired = false
 [params]
   env = "production"
   title = "Mohammad Al Qadi"
-  description = "Computer Science student & full-stack developer — portfolio, projects, and CV."
+  description = "Computer Science graduate & full-stack/AI engineer — portfolio, projects, and CV."
   keywords = ["Portfolio", "Mohammad Al Qadi", "Flutter", "Dart", "Full-stack"]
   author = "Mohammad Al Qadi"
   DateFormat = "January 2, 2006"
@@ -49,7 +49,7 @@ buildExpired = false
     Content = """
 <p style="text-align:center;margin:0 0 1.5rem 0;"><img src="/img/avatar.jpeg" alt="Mohammad Al Qadi" style="width:180px;height:180px;border-radius:50%;object-fit:cover;border:3px solid var(--border);"></p>
 
-Final-year **Computer Science** student at **Princess Sumaya University of Technology** (PSUT), Amman, and **Digital Transformation Intern at UNRWA Headquarters**. I build full-stack applications across mobile, backend, and database layers — comfortable taking a project from schema design to deployment.
+**Computer Science** graduate from **Princess Sumaya University of Technology** (PSUT), Amman, and **Digital Transformation Intern at UNRWA Headquarters**. I build full-stack, cloud, and AI applications across mobile, backend, and database layers — comfortable taking a project from schema design to deployment.
 
 I'm most at home with **Flutter / Dart**, **Node / NestJS**, and **PostgreSQL**, daily-drive **Linux**, and pick up new stacks quickly. At UNRWA I built a serverless GitHub Enterprise platform (sign-in service, multi-approver deployment gate, and Copilot usage dashboard) with zero servers, zero databases, and zero npm dependencies, plus **AutoDoc** — a local-first Docker/Podman AI documentation and Azure diagramming suite used to document **100+ large projects**.
 
