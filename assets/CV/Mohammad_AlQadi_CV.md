@@ -24,7 +24,7 @@ hr { display: none; }
 
 Amman, Jordan · +962-79-767-8128 · [mohqa.dev@outlook.com](mailto:mohqa.dev@outlook.com) · [LinkedIn](https://www.linkedin.com/in/mohammad-al-qadi-a96643261) · [GitHub](https://github.com/MohQaDev) · [MohQaDev.github.io](https://MohQaDev.github.io/) · Age 22
 
-Final-year Computer Science student (PSUT, ABET-accredited) and Digital Transformation Intern at UNRWA Headquarters. I build full-stack, cloud, and AI engineering systems end to end — turning tight infrastructure limits into zero-server enterprise platforms, local-first RAG tools, and cross-platform apps across Flutter, Node.js, PostgreSQL, Azure, and GitHub Enterprise.
+Final-year Computer Science student (PSUT, ABET-accredited) and Digital Transformation Intern at UNRWA Headquarters. I build full-stack, cloud, and AI engineering systems end to end — shipping zero-server enterprise platforms to bypass slow infrastructure cycles, local-first RAG tools, and cross-platform apps across Flutter, Node.js, PostgreSQL, Azure, and GitHub Enterprise.
 
 ## Education
 
@@ -40,7 +40,7 @@ A-Levels in Physics, Mathematics, and Computer Science (Grade **A**); **94.4%** 
 
 ### UNRWA Headquarters — Digital Transformation Intern <span class="when">Aug 2026 – Present · Amman, Jordan</span>
 
-- **Zero-Server GitHub Enterprise Platform:** As an intern without access to dedicated servers or databases, turned native GitHub features (**Pages**, **Issues**, **Actions** on self-hosted Linux runners, **branch-locked environments**, and **Git**) into a three-repo internal platform with **zero servers, zero databases, and zero npm dependencies** (Node.js 20 built-ins only), hardened with commit-SHA script pinning and bot-only trust:
+- **Zero-Server GitHub Enterprise Platform:** To bypass 1–2 month VM provisioning and infrastructure/security approval cycles, turned already-approved GitHub features (**Pages**, **Issues**, **Actions** on self-hosted Linux runners, **branch-locked environments**, and **Git**) into a three-repo internal platform with **zero servers, zero databases, and zero npm dependencies** (Node.js 20 built-ins only), hardened with commit-SHA script pinning and bot-only trust:
   - **Shared Serverless Sign-In:** Enabled static dashboards to authenticate users safely without a backend server or browser-held secrets — sealing OAuth + PKCE exchanges over Issues with ephemeral **ECIES** encryption (ECDH P-256, HKDF-SHA256, AES-256-GCM) to issue 8-hour user tokens and give downstream tools tamper-proof identity.
   - **Multi-Approver ("AND") Deployment Gate:** Solved a real DevOps gap — GitHub environments only require *any single* reviewer ("OR") unless teams chain environments — by building a central dashboard that gathers pending approvals org-wide, enforces ordered/unordered multi-person and team sign-off, syncs approver access, prevents forgery, and preserves a full audit trail.
   - **Per-User Copilot Usage & Budget Dashboard:** Gave developers self-service visibility into their own monthly AI credits and personal USD budget without exposing enterprise billing credentials or coworkers' data — pairing a locked billing GitHub App with end-to-end **RSA-OAEP + AES-GCM** encrypted replies, strict CSP, and self-cleaning issues.
