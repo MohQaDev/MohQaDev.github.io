@@ -41,7 +41,8 @@ IGCSE & A-Level *(Tawjihi Equivalency)*, graduated 2022. A-Levels in Physics, Ma
 **UNRWA Headquarters — Digital Transformation Intern** *(Aug 2026 – Present)*  
 - Built a **serverless GitHub Enterprise platform** with zero servers, zero databases, and zero npm dependencies — GitHub Pages front ends, GitHub Issues as an encrypted request mailbox, and GitHub Actions as compute — delivering a shared sign-in service (OAuth + PKCE with end-to-end encryption), a multi-approver ("AND") deployment approval gate, and a per-user Copilot usage & budget dashboard.
 - Built **AutoDoc**, a local-first containerized AI documentation & diagramming suite (`compose up` on Podman/Docker) with FastEmbed + Qdrant code indexing, parallel multi-document generation (12-document catalog + OpenAPI), iterative quality/redaction loops, multi-provider routing (GitHub Copilot, Anthropic-compatible APIs, local GGUF), Azure-icon Diagram Studio (`.drawio`/PNG/SVG), Azure DevOps ingestion, and Backstage TechDocs automation.
-- Rebuilt and deployed the **KFW Reports** Power Apps application and contribute to the **e-UNRWA** platform.
+- Contributing to **e-UNRWA**, UNRWA's refugee-services CRM platform and companion mobile application enabling refugees to access civil services such as birth certificates, marriage certificates, and identification records.
+- Rebuilt and deployed **KFW Reports** (Power Apps, Dataverse, SharePoint) to track strategic goals across UNRWA's Education and Health departments.
 
 **JoBlood — Open-Source Blood Bank System** *(University Final Year Project)*  
 Flutter Developer & Backend Developer. Built a responsive cross-platform interface (mobile / web / desktop), a Shelf/Dart REST API with 30+ endpoints, and the full PostgreSQL schema. Containerized with Docker. → [Project page](/projects/joblood/)
