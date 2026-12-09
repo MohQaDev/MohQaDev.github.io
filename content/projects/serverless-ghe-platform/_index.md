@@ -3,10 +3,6 @@ title: "Zero-Server GitHub Enterprise Platform"
 summary: "Proposed and architected a three-repository internal platform built purely from native GitHub primitives (Pages, Issues, Actions, branch-locked Environments) with zero servers, zero databases, and zero npm dependencies — delivering shared encrypted sign-in, a multi-approver 'AND' deployment gate, and a per-user Copilot usage dashboard."
 date: 2026-11-15
 weight: 3
-cover:
-  image: "/images/projects/serverless-ghe-platform/cover.svg"
-  alt: "Zero-Server GitHub Enterprise Platform architecture diagram"
-  relative: false
 tags: ["GitHub Actions", "GitHub Pages", "Node.js", "Cryptography", "DevOps", "Serverless"]
 ---
 

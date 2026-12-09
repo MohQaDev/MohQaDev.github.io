@@ -3,10 +3,6 @@ title: "AutoDoc — Local-First AI Documentation & Diagramming Suite"
 summary: "Turned a feasibility study on undocumented legacy monoliths into a single-command Docker/Podman AI documentation and Azure diagramming suite — unlocking organizational adoption of Backstage and now used to document 100+ large active and dormant enterprise projects."
 date: 2026-10-15
 weight: 4
-cover:
-  image: "/images/projects/autodoc/cover.svg"
-  alt: "AutoDoc local-first AI documentation and diagramming pipeline architecture"
-  relative: false
 tags: ["AI", "RAG", "Qdrant", "FastEmbed", "Docker", "Podman", "Backstage", "Node.js"]
 ---
 
