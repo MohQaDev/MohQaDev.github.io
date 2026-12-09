@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="AutoDoc Local-First AI Documentation and Diagramming Suite Architecture">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d1321"/>
+      <stop offset="100%" stop-color="#172033"/>
+    </linearGradient>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38bdf8"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="630" rx="20" fill="url(#bg2)"/>
+  <rect x="1" y="1" width="1198" height="628" rx="19" fill="none" stroke="#1e293b" stroke-width="2"/>
+
+  <!-- Header -->
+  <text x="56" y="72" fill="#f8fafc" font-family="Segoe UI, system-ui, -apple-system, sans-serif" font-size="32" font-weight="700">AutoDoc — AI Docs &amp; Diagramming Suite</text>
+  <text x="56" y="106" fill="#94a3b8" font-family="Segoe UI, system-ui, -apple-system, sans-serif" font-size="18">Local-first containerized pipeline documenting 100+ large active &amp; dormant enterprise codebases</text>
+
+  <!-- Badges -->
+  <rect x="802" y="42" width="168" height="32" rx="16" fill="#0f2942" stroke="#38bdf8" stroke-width="1.2"/>
+  <text x="886" y="63" text-anchor="middle" fill="#7dd3fc" font-family="Segoe UI, system-ui, sans-serif" font-size="13" font-weight="600">Docker &amp; Podman</text>
+  <rect x="984" y="42" width="160" height="32" rx="16" fill="#064e3b" stroke="#34d399" stroke-width="1.2"/>
+  <text x="1064" y="63" text-anchor="middle" fill="#6ee7b7" font-family="Segoe UI, system-ui, sans-serif" font-size="13" font-weight="600">100+ Projects</text>
+
+  <!-- Pipeline Row 1 -->
+  <text x="56" y="152" fill="#7dd3fc" font-family="Segoe UI, system-ui, sans-serif" font-size="13" font-weight="700" letter-spacing="1.2">END-TO-END AUTOMATED PIPELINE</text>
+
+  <rect x="56" y="168" width="244" height="114" rx="12" fill="#132036" stroke="#38bdf8" stroke-width="1.4"/>
+  <text x="76" y="198" fill="#7dd3fc" font-family="Segoe UI, system-ui, sans-serif" font-size="12" font-weight="700">01 · INGEST</text>
+  <text x="76" y="224" fill="#f8fafc" font-family="Segoe UI, system-ui, sans-serif" font-size="17" font-weight="700">Codebase Input</text>
+  <text x="76" y="248" fill="#94a3b8" font-family="Segoe UI, system-ui, sans-serif" font-size="13">Drag-and-drop .zip upload</text>
+  <text x="76" y="266" fill="#94a3b8" font-family="Segoe UI, system-ui, sans-serif" font-size="13">or direct Azure DevOps pull</text>
+
+  <line x1="304" y1="225" x2="332" y2="225" stroke="#38bdf8" stroke-width="2" marker-end="url(#arr)"/>
+
+  <rect x="338" y="168" width="244" height="114" rx="12" fill="#132036" stroke="#818cf8" stroke-width="1.4"/>
+  <text x="358" y="198" fill="#c7d2fe" font-family="Segoe UI, system-ui, sans-serif" font-size="12" font-weight="700">02 · LOCAL RAG</text>
+  <text x="358" y="224" fill="#f8fafc" font-family="Segoe UI, system-ui, sans-serif" font-size="17" font-weight="700">Chunk &amp; Index</text>
+  <text x="358" y="248" fill="#94a3b8" font-family="Segoe UI, system-ui, sans-serif" font-size="13">On-device FastEmbed + Qdrant</text>
+  <text x="358" y="266" fill="#94a3b8" font-family="Segoe UI, system-ui, sans-serif" font-size="13">Cuts AI token costs sharply</text>
+
+  <line x1="586" y1="225" x2="614" y2="225" stroke="#38bdf8" stroke-width="2" marker-end="url(#arr)"/>
+
+  <rect x="620" y="168" width="244" height="114" rx="12" fill="#132036" stroke="#34d399" stroke-width="1.4"/>
+  <text x="640" y="198" fill="#6ee7b7" font-family="Segoe UI, system-ui, sans-serif" font-size="12" font-weight="700">03 · PARALLEL WRITE</text>
+  <text x="640" y="224" fill="#f8fafc" font-family="Segoe UI, system-ui, sans-serif" font-size="17" font-weight="700">12-Doc Catalog</text>
+  <text x="640" y="248" fill="#94a3b8" font-family="Segoe UI, system-ui, sans-serif" font-size="13">Snippet RAG or agentic reads</text>
+  <text x="640" y="266" fill="#94a3b8" font-family="Segoe UI, system-ui, sans-serif" font-size="13">Per-doc model &amp; page targets</text>
+
+  <line x1="868" y1="225" x2="896" y2="225" stroke="#38bdf8" stroke-width="2" marker-end="url(#arr)"/>
+
+  <rect x="902" y="168" width="242" height="114" rx="12" fill="#132036" stroke="#f59e0b" stroke-width="1.4"/>
+  <text x="922" y="198" fill="#fcd34d" font-family="Segoe UI, system-ui, sans-serif" font-size="12" font-weight="700">04 · VERIFY &amp; SECURE</text>
+  <text x="922" y="224" fill="#f8fafc" font-family="Segoe UI, system-ui, sans-serif" font-size="17" font-weight="700">Check &amp; Redact</text>
+  <text x="922" y="248" fill="#94a3b8" font-family="Segoe UI, system-ui, sans-serif" font-size="13">Iterative depth top-ups &amp; rewrites</text>
+  <text x="922" y="266" fill="#94a3b8" font-family="Segoe UI, system-ui, sans-serif" font-size="13">Built-in credential redaction</text>
+
+  <!-- Bottom 3 Capability Cards -->
+  <text x="56" y="330" fill="#94a3b8" font-family="Segoe UI, system-ui, sans-serif" font-size="13" font-weight="700" letter-spacing="1.2">MODELS, DIAGRAMS &amp; PORTAL PUBLISHING</text>
+
+  <!-- Bottom Card 1: Models -->
+  <rect x="56" y="346" width="344" height="232" rx="14" fill="#111c33" stroke="#253656" stroke-width="1.5"/>
+  <rect x="56" y="346" width="344" height="6" rx="3" fill="#818cf8"/>
+  <text x="80" y="386" fill="#f8fafc" font-family="Segoe UI, system-ui, sans-serif" font-size="20" font-weight="700">Multi-Provider Routing</text>
+  <text x="80" y="418" fill="#cbd5e1" font-family="Segoe UI, system-ui, sans-serif" font-size="14">Choose a different model per document:</text>
+  <text x="80" y="454" fill="#c7d2fe" font-family="Segoe UI, system-ui, sans-serif" font-size="14" font-weight="600">• GitHub Copilot</text>
+  <text x="80" y="482" fill="#c7d2fe" font-family="Segoe UI, system-ui, sans-serif" font-size="14" font-weight="600">• Anthropic-compatible APIs</text>
+  <text x="80" y="510" fill="#c7d2fe" font-family="Segoe UI, system-ui, sans-serif" font-size="14" font-weight="600">• Local GGUF models (full version)</text>
+  <text x="80" y="548" fill="#94a3b8" font-family="Segoe UI, system-ui, sans-serif" font-size="13">Persistent volumes survive rebuilds</text>
+
+  <!-- Bottom Card 2: Diagrams -->
+  <rect x="428" y="346" width="344" height="232" rx="14" fill="#111c33" stroke="#253656" stroke-width="1.5"/>
+  <rect x="428" y="346" width="344" height="6" rx="3" fill="#38bdf8"/>
+  <text x="452" y="386" fill="#f8fafc" font-family="Segoe UI, system-ui, sans-serif" font-size="20" font-weight="700">Azure Diagram Studio</text>
+  <text x="452" y="418" fill="#cbd5e1" font-family="Segoe UI, system-ui, sans-serif" font-size="14">Spec-driven visuals with Microsoft icons:</text>
+  <text x="452" y="454" fill="#7dd3fc" font-family="Segoe UI, system-ui, sans-serif" font-size="14" font-weight="600">• Architecture, sequence &amp; data models</text>
+  <text x="452" y="482" fill="#7dd3fc" font-family="Segoe UI, system-ui, sans-serif" font-size="14" font-weight="600">• Environment &amp; timeline diagrams</text>
+  <text x="452" y="510" fill="#7dd3fc" font-family="Segoe UI, system-ui, sans-serif" font-size="14" font-weight="600">• Editable .drawio, PNG &amp; SVG exports</text>
+  <text x="452" y="548" fill="#94a3b8" font-family="Segoe UI, system-ui, sans-serif" font-size="13">Kroki · Mermaid · WeasyPrint · custom .mjs</text>
+
+  <!-- Bottom Card 3: Publishing -->
+  <rect x="800" y="346" width="344" height="232" rx="14" fill="#111c33" stroke="#253656" stroke-width="1.5"/>
+  <rect x="800" y="346" width="344" height="6" rx="3" fill="#34d399"/>
+  <text x="824" y="386" fill="#f8fafc" font-family="Segoe UI, system-ui, sans-serif" font-size="20" font-weight="700">Publish &amp; Backstage</text>
+  <text x="824" y="418" fill="#cbd5e1" font-family="Segoe UI, system-ui, sans-serif" font-size="14">Ready for repos and developer portals:</text>
+  <text x="824" y="454" fill="#6ee7b7" font-family="Segoe UI, system-ui, sans-serif" font-size="14" font-weight="600">• Repo-ready docs/ + Markdown/HTML/PDF</text>
+  <text x="824" y="482" fill="#6ee7b7" font-family="Segoe UI, system-ui, sans-serif" font-size="14" font-weight="600">• Zero-AI-cost HTML/PDF rebuild tools</text>
+  <text x="824" y="510" fill="#6ee7b7" font-family="Segoe UI, system-ui, sans-serif" font-size="14" font-weight="600">• Backstage catalog-info &amp; mkdocs.yml</text>
+  <text x="824" y="548" fill="#94a3b8" font-family="Segoe UI, system-ui, sans-serif" font-size="13">Unlocked org-wide Backstage TechDocs</text>
+</svg>

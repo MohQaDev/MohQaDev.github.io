@@ -59,6 +59,12 @@ I'm most at home with **Flutter / Dart**, **Node / NestJS**, and **PostgreSQL**,
 
 ### Featured projects
 
+#### ⚡ [Zero-Server GitHub Enterprise Platform](/projects/serverless-ghe-platform/)
+Proposed and architected a three-repository internal platform at UNRWA built purely from native GitHub primitives (**Pages, Issues, Actions, branch-locked Environments**) with **zero servers, zero databases, and zero npm dependencies** — delivering an ECIES-encrypted shared sign-in broker, a multi-approver ("AND") deployment gate, and an end-to-end encrypted Copilot usage dashboard. → [Read more](/projects/serverless-ghe-platform/)
+
+#### 📚 [AutoDoc — Local-First AI Documentation & Diagramming Suite](/projects/autodoc/)
+Turned a feasibility study on undocumented legacy monoliths into a single-command **Docker / Podman** AI documentation and Azure diagramming suite (**FastEmbed + Qdrant RAG**, 12-document catalog, multi-provider routing, Diagram Studio, **Backstage TechDocs**) now used to document **100+ large active and dormant enterprise projects**. → [Read more](/projects/autodoc/)
+
 #### 🩸 [JoBlood — Open-Source Blood Bank System](/projects/joblood/)
 A full-stack, multi-role blood bank management system built with **Flutter + Shelf/Dart + PostgreSQL**. Four user roles (Donor, Lab Staff, Lab Manager, Admin), live temperature monitoring, bilingual EN/AR UI, Firebase auth & push notifications. Shipped as my university final-year project. → [Read more](/projects/joblood/)
 

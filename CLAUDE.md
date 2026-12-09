@@ -44,6 +44,8 @@ git submodule update --remote --merge themes/PaperMod
 | About page | `content/about.md` |
 | Projects landing intro | `content/projects/_index.md` |
 | CV page (`/cv/` route) | `content/cv.md` (working source: `assets/CV/Mohammad_AlQadi_CV.md`) |
+| Zero-Server GHE Platform | `content/projects/serverless-ghe-platform/_index.md` |
+| AutoDoc overview | `content/projects/autodoc/_index.md` |
 | JoBlood overview | `content/projects/joblood/_index.md` |
 | ISS overview | `content/projects/iss/_index.md` |
 | Role/mode detail pages | `content/projects/joblood/<role>.md`, `content/projects/iss/<mode>.md` |
