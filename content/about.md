@@ -41,6 +41,7 @@ IGCSE & A-Level *(Tawjihi Equivalency)*, graduated 2022. A-Levels in Physics, Ma
 **UNRWA Headquarters — Digital Transformation Intern** *(Aug 2026 – Present)*  
 - **Proposed and architected** a **serverless GitHub Enterprise platform** (to bypass 1–2 month VM provisioning and approval cycles) with zero servers, zero databases, and zero npm dependencies — GitHub Pages front ends, GitHub Issues as an encrypted request mailbox, and GitHub Actions as compute — delivering a shared sign-in service (OAuth + PKCE with end-to-end encryption), a multi-approver ("AND") deployment approval gate, and a per-user Copilot usage & budget dashboard. → [Project page](/projects/serverless-ghe-platform/)
 - Turned a monolith documentation feasibility study into **AutoDoc** — proposing and building a local-first containerized AI documentation & diagramming suite (`compose up` on **Docker** or **Podman**) that unlocked the organization's adoption of **Backstage** and is now used to document **100+ large projects** (both active systems and dormant codebases being revived for reuse), featuring FastEmbed + Qdrant code indexing, parallel multi-document generation (12-document catalog + OpenAPI), iterative quality/redaction loops, multi-provider routing (GitHub Copilot, Anthropic-compatible APIs, local GGUF), Azure-icon Diagram Studio (`.drawio`/PNG/SVG), Azure DevOps ingestion, and Backstage TechDocs automation. → [Project page](/projects/autodoc/)
+- Built a portable **Azure DevOps → GitHub Enterprise Migration Tool** (**Python**, **Streamlit**, **PyInstaller** bundling Git & Git LFS) executing a verified 9-step parallel pipeline (up to 8 jobs) with automatic oversized-file LFS conversion, optional multi-repo merging, in-memory-only credentials, native Windows TLS (`truststore`/`schannel`), Windows Job Object cancellation, and SQLite/JSON reporting. → [Project page](/projects/ado-to-github-migration/)
 - Contributing to **e-UNRWA**, UNRWA's refugee-services CRM platform and companion mobile application enabling refugees to access civil services such as birth certificates, marriage certificates, and identification records.
 - Rebuilt and deployed **KFW Reports** (Power Apps, Dataverse, SharePoint) to track strategic goals across UNRWA's Education and Health departments.
 
@@ -59,9 +60,9 @@ Collaborated with a NestJS instructor on a social-media app with advanced privac
 
 **AI & LLM Engineering:** Agentic multi-document pipelines, Retrieval-Augmented Generation (RAG), code chunking, local embeddings (FastEmbed) & vector search (Qdrant), multi-provider model routing (GitHub Copilot, Anthropic-compatible APIs, local GGUF), quality-gate rewrite loops, secret redaction, spec-to-diagram generation (Kroki, Mermaid, Draw.io), Backstage TechDocs automation
 
-**Languages & Frameworks:** Dart, Flutter, Shelf, JavaScript / Node.js, NestJS, React Native, C++, SQL, NoSQL, PostgreSQL, Power Fx, HTML/CSS, Java, C# / .NET (working knowledge — applied through academic coursework)
+**Languages & Frameworks:** Dart, Flutter, Shelf, JavaScript / Node.js, NestJS, React Native, Python, Streamlit, PyInstaller, C++, SQL, NoSQL, PostgreSQL, SQLite, Power Fx, HTML/CSS, Java, C# / .NET (working knowledge — applied through academic coursework)
 
-**Tools & Platforms:** GitHub Enterprise (Actions, Pages, Apps), Azure & Azure DevOps, AWS, Power Platform, Dynamics 365, SharePoint, Backstage, Firebase, Docker / Podman, Figma, Git, Linux
+**Tools & Platforms:** GitHub Enterprise (Actions, Pages, Apps), Azure & Azure DevOps, AWS, Power Platform, Dynamics 365, SharePoint, Backstage, Firebase, Docker / Podman, Figma, Git & Git LFS, Linux
 
 **Other:** Fast learner, Linux daily driver, builds practical AI-powered engineering tools end to end.
 

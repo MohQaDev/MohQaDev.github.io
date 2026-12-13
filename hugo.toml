@@ -51,7 +51,7 @@ buildExpired = false
 
 **Computer Science** graduate from **Princess Sumaya University of Technology** (PSUT), Amman, and **Digital Transformation Intern at UNRWA Headquarters**. I build full-stack, cloud, and AI applications across mobile, backend, and database layers — comfortable taking a project from schema design to deployment.
 
-I'm most at home with **Flutter / Dart**, **Node / NestJS**, and **PostgreSQL**, daily-drive **Linux**, and pick up new stacks quickly. At UNRWA I built a serverless GitHub Enterprise platform (sign-in service, multi-approver deployment gate, and Copilot usage dashboard) with zero servers, zero databases, and zero npm dependencies, plus **AutoDoc** — a local-first Docker/Podman AI documentation and Azure diagramming suite used to document **100+ large projects**.
+I'm most at home with **Flutter / Dart**, **Node / NestJS**, **Python**, and **PostgreSQL**, daily-drive **Linux**, and pick up new stacks quickly. At UNRWA I built a serverless GitHub Enterprise platform (sign-in service, multi-approver deployment gate, and Copilot usage dashboard) with zero servers, zero databases, and zero npm dependencies, **AutoDoc** — a local-first Docker/Podman AI documentation and Azure diagramming suite used to document **100+ large projects** — and a portable **Azure DevOps → GitHub Enterprise Migration Tool**.
 
 📄 [Download my CV](/MohammadAlQadi_CV.pdf) &nbsp;•&nbsp; ✉️ [mohqa.dev@outlook.com](mailto:mohqa.dev@outlook.com) &nbsp;•&nbsp; 📍 Amman, Jordan
 
@@ -64,6 +64,9 @@ Proposed and architected a three-repository internal platform at UNRWA built pur
 
 #### 📚 [AutoDoc — Local-First AI Documentation & Diagramming Suite](/projects/autodoc/)
 Turned a feasibility study on undocumented legacy monoliths into a single-command **Docker / Podman** AI documentation and Azure diagramming suite (**FastEmbed + Qdrant RAG**, 12-document catalog, multi-provider routing, Diagram Studio, **Backstage TechDocs**) now used to document **100+ large active and dormant enterprise projects**. → [Read more](/projects/autodoc/)
+
+#### 🚚 [Azure DevOps → GitHub Enterprise Migration Tool](/projects/ado-to-github-migration/)
+Portable, zero-install Windows application (**Python + Streamlit + PyInstaller** bundling Git and Git LFS) running a verified **9-step parallel pipeline** (up to 8 jobs) with automatic oversized-file LFS conversion, optional multi-repo merging, in-memory-only credentials, native Windows TLS, Windows Job Object cancellation, and SQLite/JSON reporting. → [Read more](/projects/ado-to-github-migration/)
 
 #### 🩸 [JoBlood — Open-Source Blood Bank System](/projects/joblood/)
 A full-stack, multi-role blood bank management system built with **Flutter + Shelf/Dart + PostgreSQL**. Four user roles (Donor, Lab Staff, Lab Manager, Admin), live temperature monitoring, bilingual EN/AR UI, Firebase auth & push notifications. Shipped as my university final-year project. → [Read more](/projects/joblood/)
